@@ -1,0 +1,7 @@
+{
+  "name": "english-vocab-practice-scripts",
+  "private": true,
+  "type": "module",
+  "description": "英文單字練習網頁：單字表＋插圖 → 單一 HTML",
+  "dependencies": { "@napi-rs/canvas": "^0.1.65" }
+}

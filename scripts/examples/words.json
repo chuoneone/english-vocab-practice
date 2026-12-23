@@ -1,0 +1,23 @@
+{
+  "title": "Picnic Day 野餐日",
+  "file": "野餐日_單字練習",
+  "minutes": 7,
+  "groups": [
+    { "words": [
+      { "en": "apple", "zh": "蘋果", "emoji": "🍎" },
+      { "en": "sandwich", "zh": "三明治", "emoji": "🥪" },
+      { "en": "basket", "zh": "籃子", "emoji": "🧺" },
+      { "en": "tree", "zh": "樹", "emoji": "🌳" },
+      { "en": "sunny", "zh": "晴朗的", "emoji": "☀️" },
+      { "en": "ball", "zh": "球", "emoji": "⚽" }
+    ] },
+    { "words": [
+      { "en": "juice", "zh": "果汁", "emoji": "🧃" },
+      { "en": "bee", "zh": "蜜蜂", "emoji": "🐝" },
+      { "en": "dog", "zh": "狗", "emoji": "🐶" },
+      { "en": "ice cream", "zh": "冰淇淋", "emoji": "🍦" },
+      { "en": "take a photo", "zh": "拍照", "emoji": "📸" },
+      { "en": "happy", "zh": "快樂的", "emoji": "😄" }
+    ] }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "outDir": "img",
+  "groups": [
+    { "prefix": "v", "style": "可愛的 3D 動畫電影風格，色彩明亮，主體大而清楚，國中生看了不覺得幼稚", "cols": 3, "rows": 2, "square": true, "cells": [
+      { "name": "apple", "desc": "一顆紅蘋果" },
+      { "name": "sandwich", "desc": "一個夾著生菜、番茄和起司的三明治" },
+      { "name": "basket", "desc": "一個空的野餐籃" },
+      { "name": "tree", "desc": "一棵枝葉茂盛的大樹" },
+      { "name": "sunny", "desc": "藍天裡一顆大太陽，陽光灑在草地上" },
+      { "name": "ball", "desc": "一顆彩色的球" }
+    ] }
+  ]
+}
